@@ -1,11 +1,18 @@
-# Codeforces Solutions
+# Book Recommendation Dataset
 
-This repository contains my accepted solutions to Codeforces problems.
+This repository contains a curated dataset for developing and evaluating book recommendation systems.
 
-## Highlights
-- 💻 Language: C++
-- 📚 Topics: Greedy, Binary Search, Dynamic Programming, Graphs, Trees, Number Theory, Strings, Data Structures, and more.
-- 🏆 Solutions organized by contest and problem ID.
-- 🚀 Continuously updated as I solve new problems.
+## Features
+- 📚 Book metadata (title, author, publisher, publication year, ISBN)
+- ⭐ User ratings and interactions
+- 👥 User information
+- 🔍 Suitable for collaborative filtering, content-based filtering, and hybrid recommendation models
+- 🤖 Ideal for machine learning and data science projects
 
-## Repository Structure
+## Applications
+- Personalized book recommendations
+- Collaborative filtering
+- Content-based recommendation
+- Matrix factorization
+- Deep learning recommender systems
+- Recommendation system research and benchmarking
